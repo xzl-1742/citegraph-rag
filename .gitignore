@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Packaging
+dist/
+build/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.local
+
+# Local data & runtime artifacts
+data/raw_repos/
+data/bm25_index/
+pgdata/
+redisdata/
+evals/results/*.json
+evals/results/*.md
+!evals/results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp

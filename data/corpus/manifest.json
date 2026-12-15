@@ -1,0 +1,825 @@
+{
+  "generated_at": "2026-12-08T09:34:39.108662+00:00",
+  "language": "zh-CN",
+  "total_documents": 90,
+  "sources": {
+    "fastapi_zh": {
+      "repo": "https://github.com/fastapi/fastapi",
+      "path": "docs/zh/docs",
+      "commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "count": 90
+    }
+  },
+  "documents": [
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/additional-responses.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "cb893a918b8f3a18ebb0968de6d98664ebc4e5ff3336ac3594fdeabfb637b1f4",
+      "char_count": 8958,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/additional-status-codes.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "21d1cc72a871f8a97a91fdb758116bae14304fc1f4cf3443b7b3beb6d67876c3",
+      "char_count": 1661,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/advanced-dependencies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "d4aeef1a96711216c552e5711897ee296337b957695f90b8b2d3db52c0d413cf",
+      "char_count": 9953,
+      "code_fence_count": 10
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/advanced-python-types.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "dfacc4285f2c0fb853b692cdeb84f1c76efea723457a003b2f6e34395dbb8906",
+      "char_count": 1170,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/async-tests.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "97faa3412f38d07c951565b516c417bade4539a1166cb7fff52cde05ae42a552",
+      "char_count": 3316,
+      "code_fence_count": 7
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/behind-a-proxy.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "d4c681646e21eefcaa058128026a59aea15f47fe84f4bb28127da48e55fb0383",
+      "char_count": 10532,
+      "code_fence_count": 20
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/custom-response.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "56d2bc0218fcf67ac1437ed95a8a697f8a4071dbac04de8c175a126c3ddee770",
+      "char_count": 9759,
+      "code_fence_count": 16
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/dataclasses.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e5563a8468701f54a81dcb84d05483454639ff2ad2d6b1d316146ac5fe671a61",
+      "char_count": 4312,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/events.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "c003e396e24288999a78d88c9b24bc3edd249c0ab96751c36a568fb5f93406c6",
+      "char_count": 6288,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/generate-clients.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "d8b0c693b302c35811ef490104888536c809a61f5712d8a160b1c51343d6c804",
+      "char_count": 7115,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/json-base64-bytes.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "27d81899f972896944b38bf9f85abff7b7b4ecd4491b56badc3267fe3f493b7c",
+      "char_count": 2417,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/middleware.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "ba51314825988e92c9fe63d410272ff0bffc5e3b83b8479f041d250ef66f5d88",
+      "char_count": 3036,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/openapi-callbacks.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "d599e23e973faeb19b2325c2522d1dc6855629236edae1d2b931c81c14db663a",
+      "char_count": 9410,
+      "code_fence_count": 11
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/openapi-webhooks.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "9d1e902ab3e81310287c35dc66ca4e323f53453d25bfe3a32a490c780ccda29a",
+      "char_count": 2067,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/opentelemetry.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "dbf19479a32a528e9c2c887fdd82dea75286ade726fea76746f4ed1356c1889f",
+      "char_count": 5265,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/path-operation-advanced-configuration.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7eff45970aba32e239e3e1bc48810ffd8b663039035ea563be24541388e60225",
+      "char_count": 7895,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/request-body-limits.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "20293a7b17289ef911492e0c46562bb1060260347442b5ae508d437e0eaefd8d",
+      "char_count": 2763,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/response-change-status-code.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "def366a5f3df194c442d9ad73c02504af13581373e7a788aea175b671e9fd386",
+      "char_count": 1092,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/response-cookies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "97478c2c7d4bdccd6b9f8d3d3ee89721c678dc0e3085de60e4d6018e237526ee",
+      "char_count": 1772,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/response-directly.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7bac4c5276d5d2f001dbb21d6f9a7413a514d44f63b2c3f08d2a51ab09e73f59",
+      "char_count": 3521,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/response-headers.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "fec90c753674a44f02583a635ef91e849d75b460c250a6f61b42bd8f034bb73d",
+      "char_count": 1715,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/security/http-basic-auth.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "435711c496fc21c4902c06b596bbc89b4b47d6c90f93e15c0d7a6d858aa03adc",
+      "char_count": 5335,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/security/oauth2-scopes.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "29ffbbc25e193963b98744ffa360e86933d332f23aa48b30388f9e736d17e162",
+      "char_count": 50852,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/settings.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "77e9e0045bbbb161cd8369bc9c66081e29a25d7a7536ab235ed4608191a7bb26",
+      "char_count": 10188,
+      "code_fence_count": 19
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/stream-data.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "594a46e9e4133a6d7190354f68ff530d1256b5fc1058f6b6e55d5dbfc691a41f",
+      "char_count": 9533,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/strict-content-type.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "602586704858b7d51894429e7843ef576e651d52dea2f17dfeb22c2aa1d8e041",
+      "char_count": 1767,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/sub-applications.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "b1fec8a2853b3e17d9bf233cc6eefb791124da02c6740b53a03384a9d4191fa7",
+      "char_count": 2267,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/templates.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "c57fc6144eca6dec7196c088f1e50db97f4dc270b6074394ff5e5f5f3f4dcb51",
+      "char_count": 3994,
+      "code_fence_count": 17
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/testing-dependencies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7d7491813b225539e75e62e526036cd8a2e88b7142859482de62cb3baef58d8e",
+      "char_count": 2515,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/testing-events.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "10945229b2babb5b40178c5866b7845fae0e31fe443e1fce84abb797f0101d78",
+      "char_count": 2058,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/testing-websockets.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "b2729828eccd9ba72d7f29a8017a7d2e1bd3b269dfae59657b3d2a5b310bb13e",
+      "char_count": 1018,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/using-request-directly.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e3450cfff752389a1748637da85178625824ef79410ffcbaffe0bae6e4edd3a5",
+      "char_count": 1336,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/websockets.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "64c16ab6a52bb47e8f663bb5353e451752759953abbb8762242e9badd0c83585",
+      "char_count": 13037,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/advanced/wsgi.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "156a6468178cc91905e8b36436c94b14135877f01778f26a9a5d870478aa9ad8",
+      "char_count": 1363,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/background-tasks.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "0ccdf189c071260fe8be80e367955868f88fa5a79a835b0575372ee8dcf8f4c0",
+      "char_count": 4306,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/bigger-applications.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7743dba473706d450be23116b01aa037cba122f1cacbd99edd2c8bcbd323528b",
+      "char_count": 19174,
+      "code_fence_count": 30
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/body-fields.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "548b3ebdb61b0348910956dab5314aed2ca7dc57dd790b794425a18e9d166777",
+      "char_count": 2372,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/body-multiple-params.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "71329b794552fb2320ec3b9dd85e3fc76280d618c5aa4c17ba24063036b3c5a2",
+      "char_count": 5388,
+      "code_fence_count": 12
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/body-nested-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "419ee2820f5ec5a45e3e70d78af2437db084a10df05b79bc6759c6697b427fc6",
+      "char_count": 7526,
+      "code_fence_count": 14
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/body-updates.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "ba96ea604975893feb9090bdbed5f75288745460d918ca134a06423805c0479b",
+      "char_count": 5910,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/body.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "b72557f4d3c363687485b3d80676a1ff16b50bb71d9a5a5d3d29101545af8146",
+      "char_count": 5279,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/cookie-param-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "9f0c0550b7b90c200643d7ff78633f94f65dc106e345db4c0755b63bf38683a0",
+      "char_count": 3444,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/cookie-params.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "253454663e931da3fe9eea5f3c1e6086c01cf52a5c1a2f29aa2c8b7fae24de35",
+      "char_count": 1208,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/cors.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "41da47ff01b686667b0f6b3392eb4ba12311e253206b22e25b3914bc7068f3a8",
+      "char_count": 3397,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/debugging.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "849f35f98b782db161af3d24a6767f80789d34523fc40bb85ce95dee4456bbb2",
+      "char_count": 1770,
+      "code_fence_count": 7
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/classes-as-dependencies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "f8864fb2cd21441260ad02e4bb6e6ca16656891666efece76a5c9360bc5b6ecb",
+      "char_count": 8263,
+      "code_fence_count": 23
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/dependencies-in-path-operation-decorators.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "5d913367bc472211a540bb0592d2bef7ce2b6daf6df8fe6f81997c9af0b61af3",
+      "char_count": 3899,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/dependencies-with-yield.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e9e1038036a83fc476aa5138a429d2c80bc0748184594776c613d60cce498fd6",
+      "char_count": 11726,
+      "code_fence_count": 14
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/global-dependencies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7de013e1f4aba42ff32b1a6f7e88d9a459a5df75daa8c3fa60b717ad75b3f8fb",
+      "char_count": 1263,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/index.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "89aba9d3163aa6d6c6fe2f8afe361ffa27cf4fdca57550c7e4c8d1b22dd14a99",
+      "char_count": 6495,
+      "code_fence_count": 7
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/dependencies/sub-dependencies.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7c66e649601692cb1c7ae3a6b7ba30677cc4f937fc0241bb9067f35a69541612",
+      "char_count": 3664,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/encoder.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "3d9ce5a7227fbd112bf536552666dd88a2f1f2b261fbc42ae6143fecb64dd948",
+      "char_count": 1266,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/extra-data-types.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "abb3f768779a63101f940b25c2a4d24ce5e1f7734615e896db4363cbfa904e52",
+      "char_count": 3070,
+      "code_fence_count": 2
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/extra-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "8b3856956b808c31605a1de23dbc526b600855fd7c2e78f7bde64d4c7f875ea9",
+      "char_count": 6860,
+      "code_fence_count": 17
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/first-steps.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "0d384b631ffb0e4cbdac04e8c0d5ea989af16d471e54b1ad6abb5cf219e2f5be",
+      "char_count": 10517,
+      "code_fence_count": 21
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/frontend.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "a30cc7c7e669d0c35e596b620cd99428a5fa8d097ad9e193e76e9b9751922fbf",
+      "char_count": 3977,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/handling-errors.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "264e2ad7200caeedfa258270102f79471a784babaaf64c0da85f26f3e4151b82",
+      "char_count": 10007,
+      "code_fence_count": 16
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/header-param-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "610d19cc21f236c12d35e81c3af8169f9a9d0a206bad66454770ffbd5fcb59b2",
+      "char_count": 3901,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/header-params.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "c9a6e115964c7679414d0ada667ed9d49df643fff9729e73fb96f54d5f2f8ff3",
+      "char_count": 2352,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/index.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "1c11b001090ee4a9ce827ffef33648d16e15d250b36230bf7bb423f58037bd63",
+      "char_count": 5325,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/metadata.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "2070b89c523de547fc507fe8b6b8b8d0f71f733c23c1557b0419e35a5a1b36f8",
+      "char_count": 6768,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/middleware.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "aaa3b0dfa85d431d463e18896cad0cac10bc912f493600b162971c8e2406df88",
+      "char_count": 2765,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/path-operation-configuration.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "376f48105f48a22112d399d2d5c22e62ccb3a5a979f7977663a48ff13ae53b75",
+      "char_count": 5303,
+      "code_fence_count": 7
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/path-params-numeric-validations.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "4a90bc1ee77a4b9f0c82b9aee10f7bf1b1a948caccaad9187faf355ebcd0ba7c",
+      "char_count": 6054,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/path-params.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "44610f72de3e620b459db3dbc3d1535a04c0811b3923834f8f94a3984f46d530",
+      "char_count": 8236,
+      "code_fence_count": 15
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/query-param-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "f38a990c81eb07ccd4aa1d9887faee73b1223f352e4f75f20293586ca6f9fe1d",
+      "char_count": 4110,
+      "code_fence_count": 7
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/query-params-str-validations.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "b0d95e599954f46784840f64be0d4cb29398394a1a0d921261cbef1a1263c442",
+      "char_count": 15273,
+      "code_fence_count": 37
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/query-params.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "71a8b239dc3ad1b62e7c698a8fab54631450f37535dc7fcb82be5c1821039135",
+      "char_count": 4293,
+      "code_fence_count": 19
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/request-files.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "3d32096d93bc8c2c28972e23408c5287ecfe76398085a66d74cafee0ec6d56dd",
+      "char_count": 7597,
+      "code_fence_count": 10
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/request-form-models.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "61b046452d300f924fe7a81dfc12c6635e6867da0b5d0da97828c027de03d4bf",
+      "char_count": 5645,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/request-forms-and-files.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "ed16141f8dd03c36b184f1424b28703ebe5aa6a0100e45840edc6f4359e4cd96",
+      "char_count": 1495,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/request-forms.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "6c7b9d469de079729a1d2b90f40800ffb297ccf238601104f78d6423976c287c",
+      "char_count": 2382,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/response-model.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e255960f7da9fa825eefec1a13d75881ec939ee2deaee94cdaebf7488a7561b3",
+      "char_count": 15024,
+      "code_fence_count": 21
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/response-status-code.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "fb772db0de45ec340f19db71d2a3393f452ec6f6bc9b56c318e87a273ca12bf1",
+      "char_count": 2453,
+      "code_fence_count": 3
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/schema-extra-example.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "31f0d99cb04feae5080f81170ca6e1d2605633e4bc968f91cafd1381e7252607",
+      "char_count": 9628,
+      "code_fence_count": 5
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/security/first-steps.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "8aeaf1b79e0a1695615229fc03332f7d7692aeadfb547c21e8b042c20e164570",
+      "char_count": 5074,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/security/get-current-user.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "a7a66899861aad68645c373da3dac03aab6b41dae88f1f66d9161f288295a82f",
+      "char_count": 5806,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/security/oauth2-jwt.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e2535db54cd48287918f87476fa28ad3a3ac6b52145a8aa5ec522be3087d87e1",
+      "char_count": 22294,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/security/simple-oauth2.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "27758ee9f676c60b743d4d6f3275d2a79b3dea5d00c84e596d780c64ea26de15",
+      "char_count": 17794,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/server-sent-events.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "d7e6c63e830bffd4461023239455e58f32973aa9456664aeb39cfe4d3157e434",
+      "char_count": 6668,
+      "code_fence_count": 9
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/sql-databases.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "7a47d6b6ac77fb7acf9676f9289a3b42a2adad307a9649f4f3681c70732e2c9d",
+      "char_count": 12955,
+      "code_fence_count": 22
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/static-files.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "dc729d05aaf0bdbdf9922f732f7ce529a4ec086eb1f9b13042bab9fba2626b42",
+      "char_count": 1166,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/stream-json-lines.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "294f73dca696e9c11a48369c0721bd9009b5870c946fdae37a9232786fa6c662",
+      "char_count": 3754,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/tutorial/testing.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "8ec2579d1159401ec2b8aa2638a5232add86e0acc1871ef9d316aecc7bf1923d",
+      "char_count": 6996,
+      "code_fence_count": 11
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/_llm-test.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "3ffd93d1f2cdb16215cb37c96905592faa079b65aa182afa038f5ff7f887e2e5",
+      "char_count": 6315,
+      "code_fence_count": 4
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/ai-development.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "9a5ae801330ab7f2e3a459efaa81692b4cb9a89487eb264a4a1ca9d4ad042cc5",
+      "char_count": 1589,
+      "code_fence_count": 6
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/async.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "dedbe9a8740b769f7a0bbab8d6e6ace535749f79eba005b33f641b1afe8108b0",
+      "char_count": 10966,
+      "code_fence_count": 8
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/deployment/docker.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "e3859952a40c53eaf67751dd925737491b0e9d230b515845fa92510edbc19589",
+      "char_count": 14344,
+      "code_fence_count": 18
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/deployment/fastapicloud.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "3e0b9b9f79718788c06c333243ffdacadc3959b758e45acbd3a8b5ebd305d756",
+      "char_count": 972,
+      "code_fence_count": 1
+    },
+    {
+      "source": "fastapi_zh",
+      "language": "zh-CN",
+      "rel_path": "fastapi_zh/deployment/manually.md",
+      "upstream_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+      "sha256": "b36ff1c7d026c6eaa9ee385754ad56c4ae04ddfbc1714c692e123bbbe20c58df",
+      "char_count": 4733,
+      "code_fence_count": 4
+    }
+  ]
+}

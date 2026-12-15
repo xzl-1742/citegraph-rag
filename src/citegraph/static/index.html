@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CiteGraph-RAG 调试台</title>
+  <style>
+    :root {
+      --bg: #0f172a; --panel: #1e293b; --border: #334155;
+      --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8;
+      --ok: #22c55e; --warn: #f59e0b; --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--text); padding: 20px;
+    }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    h1 { font-size: 20px; margin: 0; color: var(--accent); }
+    .controls { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+    input[type="text"] {
+      flex: 1; min-width: 280px; padding: 10px 14px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--panel); color: var(--text); font-size: 14px;
+    }
+    select, button {
+      padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 14px; cursor: pointer;
+    }
+    button.primary { background: var(--accent); color: #0f172a; font-weight: 600; border: none; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .presets { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    .chip { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: #1e293b; border: 1px solid var(--border); cursor: pointer; }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+    .grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 16px; min-height: 420px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .card h2 { margin: 0; font-size: 15px; color: var(--muted); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    #answer { white-space: pre-wrap; line-height: 1.7; font-size: 14px; }
+    .stage-pill {
+      display: inline-block; font-size: 12px; padding: 3px 8px; border-radius: 6px;
+      margin: 2px 4px 2px 0; background: #0f172a; border: 1px solid var(--border);
+    }
+    .citation-item {
+      background: #0f172a; border-left: 3px solid var(--accent); padding: 8px 10px;
+      border-radius: 6px; font-size: 12px; margin-bottom: 8px;
+    }
+    .citation-item .meta { color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+    .trace-box { font-family: ui-monospace, Consolas, monospace; font-size: 12px; background: #0f172a; padding: 10px; border-radius: 6px; white-space: pre-wrap; color: #cbd5e1; }
+    .badge-ok { color: var(--ok); } .badge-refuse { color: var(--warn); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CiteGraph-RAG · CRAG 防幻觉问答调试台</h1>
+    <span style="color: var(--muted); font-size: 13px;">FastAPI 官方中文知识库（90 篇 · 1,173 子块）</span>
+  </header>
+
+  <div class="controls">
+    <input id="query" type="text" placeholder="输入 FastAPI 技术问题（或故意输入库外问题测试拒答护栏）..." />
+    <select id="mode">
+      <option value="hybrid_rerank" selected>hybrid_rerank（完整精排版）</option>
+      <option value="hybrid">hybrid（混合粗排）</option>
+      <option value="dense">dense（纯向量）</option>
+    </select>
+    <button id="askBtn" class="primary" onclick="ask()">发送提问</button>
+  </div>
+
+  <div class="presets">
+    <span class="chip" onclick="setQ('FastAPI 里怎么关闭 Depends 的默认缓存？')">示例1：关闭 Depends 缓存</span>
+    <span class="chip" onclick="setQ('OAuth2PasswordBearer 的 tokenUrl 参数有什么作用？')">示例2：OAuth2PasswordBearer</span>
+    <span class="chip" onclick="setQ('如何在测试时覆盖 FastAPI 的依赖项？')">示例3：测试覆盖依赖项</span>
+    <span class="chip" onclick="setQ('Spring Boot 里的 HandlerInterceptor 拦截器怎么配置？')">示例4（库外拒答）：Spring Boot 拦截器</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>流式回答（强制带 [1][2] 引用溯源）</h2>
+      <div id="stages"></div>
+      <div id="answer" style="flex: 1;"></div>
+      <div>
+        <h2 style="margin-bottom: 8px;">校验通过的引用出处</h2>
+        <div id="citations" style="color: var(--muted); font-size: 13px;">等待提问...</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>LangGraph CRAG 执行轨迹 & 检索明细</h2>
+      <div id="trace" class="trace-box">等待执行...</div>
+      <h2 style="margin-top: 6px;">各轮检索候选明细（改写前后对比）</h2>
+      <div id="retrieved" style="overflow-y: auto; max-height: 460px;"></div>
+    </div>
+  </div>
+
+  <script>
+    function setQ(text) { document.getElementById('query').value = text; }
+
+    async function ask() {
+      const query = document.getElementById('query').value.trim();
+      if (!query) return;
+      const mode = document.getElementById('mode').value;
+      const btn = document.getElementById('askBtn');
+      btn.disabled = true;
+
+      const stagesEl = document.getElementById('stages');
+      const answerEl = document.getElementById('answer');
+      const citationsEl = document.getElementById('citations');
+      const traceEl = document.getElementById('trace');
+      const retrievedEl = document.getElementById('retrieved');
+
+      stagesEl.innerHTML = '';
+      answerEl.textContent = '';
+      citationsEl.innerHTML = '生成中...';
+      traceEl.textContent = '执行中...';
+      retrievedEl.innerHTML = '';
+
+      try {
+        const resp = await fetch('/api/v1/chat/stream', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query, mode, top_k: 5, use_cache: true })
+        });
+        const reader = resp.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = '';
+        let currentEvent = 'message';
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split('\n');
+          buffer = lines.pop() || '';
+
+          for (const line of lines) {
+            if (line.startsWith('event: ')) {
+              currentEvent = line.slice(7).trim();
+            } else if (line.startsWith('data: ')) {
+              const payload = JSON.parse(line.slice(6));
+              if (currentEvent === 'stage') {
+                let label = payload.node;
+                if (payload.decision) label = `${payload.node}: ${payload.decision}`;
+                if (payload.rewritten_query) label = `rewrite_query → 「${payload.rewritten_query}」`;
+                stagesEl.innerHTML += `<span class="stage-pill">${label}</span>`;
+              } else if (currentEvent === 'retrieval_round') {
+                const badgeColor = payload.decision === 'generate' ? 'var(--ok)' : (payload.decision === 'rewrite' ? 'var(--warn)' : 'var(--danger)');
+                const itemsHtml = (payload.chunks || []).map((r, i) =>
+                  `<div class="citation-item"><div class="meta">#${i+1} ${r.doc_path} | ${r.header_path}</div><div style="color: var(--muted);">final=${r.final_score} | dense=${r.dense_score} | bm25=${r.bm25_score} | rerank=${r.rerank_score}</div></div>`
+                ).join('') || '<div style="color: var(--muted); font-size: 12px;">本轮未召回任何文档</div>';
+                retrievedEl.innerHTML += `
+                  <div style="margin-bottom: 14px; padding: 10px; border: 1px solid var(--border); border-radius: 8px; background: rgba(15,23,42,0.5);">
+                    <div style="font-size: 13px; font-weight: 600; margin-bottom: 6px;">
+                      第 ${payload.round} 轮检索 · 查询词：「${payload.query}」
+                      <span style="color: ${badgeColor}; margin-left: 6px;">[${payload.decision}: ${payload.reason}]</span>
+                    </div>
+                    ${itemsHtml}
+                  </div>`;
+              } else if (currentEvent === 'token') {
+                answerEl.textContent += payload.delta;
+              } else if (currentEvent === 'citations') {
+                if (payload.citations && payload.citations.length) {
+                  citationsEl.innerHTML = payload.citations.map(c =>
+                    `<div class="citation-item"><div class="meta">[${c.index}] ${c.doc_path} · ${c.header_path} (score=${c.score.toFixed(3)})</div><div>${c.snippet}...</div></div>`
+                  ).join('');
+                } else {
+                  citationsEl.innerHTML = '<span style="color: var(--warn);">无有效引用（可能已触发拒答护栏）</span>';
+                }
+              } else if (currentEvent === 'trace') {
+                traceEl.textContent = JSON.stringify(payload, null, 2);
+              } else if (currentEvent === 'error') {
+                answerEl.textContent += `\n[错误] ${payload.message}`;
+              }
+            }
+          }
+        }
+      } catch (err) {
+        answerEl.textContent = '请求失败: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    document.getElementById('query').addEventListener('keydown', e => {
+      if (e.key === 'Enter') ask();
+    });
+  </script>
+</body>
+</html>
